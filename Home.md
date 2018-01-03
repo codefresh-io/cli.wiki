@@ -1,1 +1,1 @@
-Welcome to the codefresh wiki!
+Welcome to the Codefresh CLI wiki!
